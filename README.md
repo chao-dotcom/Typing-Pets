@@ -1,6 +1,6 @@
 # Typing Pets
 
-![alt](./img/demo.gif)
+![alt](./assets/demo.gif)
 
 A floating desktop keyboard & pixel pet companion for Windows.
 
