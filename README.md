@@ -5,6 +5,10 @@
 A floating desktop keyboard & pixel pet companion for Windows.
 
 ## Features
+
+![alt](./assets/demo.png)
+
+
 - **Minimalist White–Black–Gray Widget**:
   - Compact 60% keyboard overlay that sits cleanly in the corner of your screen with **Windows Taskbar & System Tray icon** support.
 - **Per-Key Bounce & 3-Stage Accelerating Orange Warmth**:
